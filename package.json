@@ -1,0 +1,9 @@
+{
+  "name": "konso-karat-zurya-innovation-portal",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "php -S localhost:8000 -t . dev-router.php",
+    "start": "php -S localhost:8000 -t . dev-router.php"
+  }
+}

@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /database/
+Disallow: /includes/
+Disallow: /scripts/
+Disallow: /info/
+Disallow: /paragraph/
+Disallow: /uploads/research/
+
+Sitemap: https://konsozoneint.gov.et/sitemap.php

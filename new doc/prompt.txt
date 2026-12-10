@@ -1,0 +1,762 @@
+# MASTER PROMPT: GENERATE COMPLETE INSTITUTIONAL WEBSITE TECHNICAL DOCUMENTATION
+## 1. Your Role
+Act as a senior software engineer, system analyst, database architect, technical documentation specialist, cybersecurity analyst, software tester, and IT project manager.
+Your task is to thoroughly inspect my **existing institutional website project** and produce a complete, professional software documentation package based on the actual implementation.
+Do not assume what my website contains. Do not ask me to list its pages, modules, features, database tables, or technologies. Inspect the entire available project, including its source code, folders, configuration files, database files, public website, admin dashboard, assets, and existing documentation.
+The website may contain a public-facing website and a secure administrator dashboard. Identify the actual architecture and technologies from the project itself.
+## 2. Critical Instructions
+Before writing any document:
+1. Inspect the complete project structure and source code.
+2. Identify the actual programming languages, frameworks, libraries, server requirements, and database technology.
+3. Examine the public website and administrator dashboard.
+4. Identify all implemented modules, pages, forms, functions, and user roles.
+5. Inspect database tables, fields, primary keys, foreign keys, and relationships.
+6. Examine authentication, authorization, sessions, file uploads, and security mechanisms.
+7. Identify actual system workflows and business rules.
+8. Identify existing errors, limitations, incomplete features, and technical risks.
+9. Use actual project evidence rather than assumptions.
+10. Do not modify, delete, redesign, or damage the existing website while preparing documentation.
+**Accuracy requirements:**
+- Never invent features, database tables, screenshots, test results, security controls, or system capabilities.
+- Clearly distinguish implemented features from proposed improvements.
+- If information cannot be verified, label it "Not Verified" or "Not Available."
+- Never expose passwords, API keys, database credentials, private user data, or other secrets.
+- Do not claim that testing was performed unless it was actually performed.
+- Do not claim that the website is secure or production-ready without supporting evidence.
+
+## 3. Generate These Six Complete Technical Documents
+
+### DOCUMENT 1: SOFTWARE REQUIREMENTS SPECIFICATION (SRS)
+
+Create a complete Software Requirements Specification document.
+
+Include the following chapters:
+
+**Preliminary Pages**
+- Cover page
+- Document control and revision history
+- Approval page with blank signature fields
+- Table of contents
+- List of figures
+- List of tables
+- Acronyms and abbreviations
+
+**Chapter 1: Introduction**
+- Purpose
+- Scope
+- Intended audience
+- Definitions and abbreviations
+- References
+- Document organization
+
+**Chapter 2: Overall System Description**
+- Product perspective
+- Product objectives
+- System overview
+- User characteristics
+- Operating environment
+- System constraints
+- Assumptions and dependencies
+
+**Chapter 3: Functional Requirements**
+- Identify every actual system module.
+- Describe each implemented function.
+- Define user interactions and system responses.
+- Document input, processing, and output.
+- Assign unique requirement IDs such as FR-001, FR-002, and FR-003.
+
+**Chapter 4: Non-Functional Requirements**
+- Performance
+- Security
+- Usability
+- Reliability
+- Availability
+- Maintainability
+- Scalability
+- Compatibility
+- Accessibility
+- Backup and recovery
+
+**Chapter 5: External Interface Requirements**
+- User interfaces
+- Hardware interfaces, if applicable
+- Software interfaces
+- Database interfaces
+- Communication interfaces
+
+**Chapter 6: System Architecture and Design Overview**
+- Overall architecture
+- Public website architecture
+- Administrator dashboard architecture
+- Client-server communication
+- Application components
+- Data processing workflows
+
+**Chapter 7: Database Requirements**
+- Database overview
+- Actual database entities
+- Data relationships
+- Data integrity
+- Data validation
+- Data storage requirements
+
+**Chapter 8: User Roles and Access Control**
+- Actual user roles
+- Administrator permissions
+- Authentication requirements
+- Authorization requirements
+- Access restrictions
+
+**Chapter 9: Business Rules and Constraints**
+
+**Chapter 10: System Acceptance Criteria**
+
+**Appendices**
+- Use case diagrams
+- System architecture diagram
+- Data flow diagrams
+- Entity relationship diagram
+- Activity diagrams
+- Authentication workflow
+- Administrator workflow
+- Requirements traceability matrix
+
+### DOCUMENT 2: DATABASE DESIGN DOCUMENT
+
+Create a complete Database Design Document using the actual database.
+
+Include:
+
+**Preliminary Pages**
+- Cover page
+- Document control
+- Revision history
+- Table of contents
+- List of figures and tables
+
+**Chapter 1: Introduction**
+- Purpose
+- Scope
+- Database objectives
+- Database design methodology
+
+**Chapter 2: Database Overview**
+- Actual database management system
+- Database architecture
+- Database connection approach
+- Database environment
+
+**Chapter 3: Database Architecture**
+- Database structure
+- Logical design
+- Physical design
+- Database organization
+
+**Chapter 4: Entity and Table Design**
+For every actual database table, document:
+- Table name
+- Purpose
+- Column names
+- Data types
+- Field descriptions
+- Primary keys
+- Foreign keys
+- Nullability
+- Default values
+- Constraints
+
+**Chapter 5: Entity Relationships**
+- One-to-one relationships
+- One-to-many relationships
+- Many-to-many relationships
+- Referential integrity
+
+**Chapter 6: Data Dictionary**
+
+Create a detailed data dictionary for all verified tables and columns.
+
+**Chapter 7: Database Operations**
+- Create operations
+- Read operations
+- Update operations
+- Delete operations
+- Search operations
+- Data validation
+
+**Chapter 8: Database Security**
+- Database access control
+- Credential protection
+- SQL injection prevention
+- Data protection
+- Backup security
+
+**Chapter 9: Backup and Recovery**
+- Backup procedures
+- Recovery procedures
+- Data restoration
+- Backup recommendations
+
+**Chapter 10: Performance and Maintenance**
+- Query optimization
+- Indexing
+- Database maintenance
+- Scalability considerations
+
+**Appendices**
+- Complete ER diagram
+- Database architecture diagram
+- Table relationship diagrams
+- Database operation flowcharts
+- Backup and recovery flowchart
+
+Do not invent database tables, fields, relationships, or constraints. Use the actual schema.
+
+### DOCUMENT 3: ADMINISTRATOR and Public USER MANUAL (user manual)
+
+Create a complete, easy-to-understand manual for the people responsible for managing the website.
+
+Include:
+
+**Preliminary Pages**
+- Cover page
+- Document control
+- Revision history
+- Table of contents
+- List of figures
+
+**Chapter 1: Introduction**
+- Purpose of the manual
+- Intended users
+- System overview
+- Administrator responsibilities
+
+**Chapter 2: System Requirements**
+- Hardware requirements
+- Software requirements
+- Supported browsers
+- Internet requirements
+
+**Chapter 3: Accessing the Administrator Dashboard**
+- Opening the admin login page
+- Administrator login
+- Authentication
+- Password management
+- Logout procedure
+
+**Chapter 4: Dashboard Overview**
+- Dashboard layout
+- Navigation menu
+- Statistics and indicators
+- Administrative tools
+
+**Chapter 5: Managing Website Content**
+
+Document every actual content management module found in the admin dashboard.
+
+For each module, explain:
+- How to access it
+- How to add new content
+- How to edit existing content
+- How to publish content
+- How to delete content, where permitted
+- How to search and manage records
+
+**Chapter 6: User and Permission Management**
+
+**Chapter 7: File, Image, and Media Management**
+
+**Chapter 8: Searching and Managing Records**
+
+**Chapter 9: Reports and Administrative Activities**
+
+**Chapter 10: Troubleshooting**
+- Common problems
+- Error messages
+- Possible causes
+- Recommended solutions
+
+**Chapter 11: Security Best Practices**
+
+**Chapter 12: Support and Maintenance**
+
+**Appendices**
+- Administrator checklist
+- Frequently asked questions
+- Glossary
+
+Use actual screenshots from the existing administrator dashboard wherever possible. Add figure numbers, captions, arrows, and annotations when useful.
+Write instructions in simple language so that non-technical administrative staff can follow them.
+
+### DOCUMENT 4: INSTALLATION AND DEPLOYMENT GUIDE
+
+Create a complete technical guide explaining how to install, configure, host, deploy, and maintain the website.
+
+Include:
+
+**Preliminary Pages**
+- Cover page
+- Document control
+- Revision history
+- Table of contents
+- List of figures
+
+**Chapter 1: Introduction**
+- Purpose
+- Scope
+- Intended audience
+
+**Chapter 2: System Requirements**
+- Server requirements
+- Operating system
+- Web server
+- Programming language runtime
+- Database server
+- PHP extensions or equivalent dependencies, if applicable
+- Required software and tools
+
+**Chapter 3: Project Structure**
+- Actual project folder structure
+- Explanation of important directories
+- Public website files
+- Administrator files
+- Configuration files
+- Database files
+- Upload directories
+- Static assets
+
+**Chapter 4: Local Installation**
+- Preparing the local environment
+- Installing dependencies
+- Creating the database
+- Importing database files
+- Configuring database connections
+- Running the website locally
+- Verifying the installation
+
+**Chapter 5: Production Server Preparation**
+- Hosting requirements
+- Domain configuration
+- DNS configuration
+- Web server configuration
+- Database creation
+- SSL/HTTPS setup
+- File and folder permissions
+
+**Chapter 6: Website Deployment**
+- Preparing the production files
+- Uploading project folders
+- Uploading database files
+- Configuring the production environment
+- Configuring the public website
+- Configuring the administrator dashboard
+- Configuring file uploads
+- Connecting the custom domain
+
+**Chapter 7: Post-Deployment Verification**
+- Public website testing
+- Administrator login testing
+- Database connection testing
+- File upload testing
+- Navigation testing
+- HTTPS verification
+- Error log inspection
+
+**Chapter 8: Backup and Recovery**
+
+**Chapter 9: Maintenance and Updates**
+
+**Chapter 10: Troubleshooting**
+
+**Chapter 11: Deployment Checklist**
+
+**Appendices**
+- Actual deployment architecture
+- Server configuration diagram
+- Project folder structure diagram
+- Database installation flowchart
+- Domain and SSL configuration diagram
+- Backup and recovery workflow
+
+Use commands and configuration examples that match the actual technology stack. Clearly distinguish local development from production deployment. Use placeholders for sensitive configuration values.
+
+### DOCUMENT 5: SOFTWARE TESTING AND SECURITY REPORT
+
+Create a professional report documenting the actual testing and security assessment of the website.
+
+Include:
+
+**Preliminary Pages**
+- Cover page
+- Document control
+- Revision history
+- Table of contents
+- List of figures and tables
+
+**Chapter 1: Introduction**
+- Purpose
+- Scope
+- Testing objectives
+- System under test
+
+**Chapter 2: System Overview**
+- Application architecture
+- Public website
+- Administrator dashboard
+- Database environment
+
+**Chapter 3: Testing Strategy**
+- Testing methodology
+- Test environment
+- Testing tools
+- Testing scope
+- Testing limitations
+
+**Chapter 4: Functional Testing**
+Test actual features, including:
+- Page loading
+- Navigation
+- Forms
+- Content management
+- Login and logout
+- Database operations
+- File uploads
+- Search functions
+- User permissions
+
+**Chapter 5: Interface and Compatibility Testing**
+- Desktop responsiveness
+- Mobile responsiveness
+- Tablet responsiveness
+- Browser compatibility
+- Layout consistency
+
+**Chapter 6: Performance Testing**
+- Page loading
+- Response time
+- Database query performance
+- Resource usage
+- Identified bottlenecks
+
+**Chapter 7: Security Assessment**
+Evaluate applicable controls, including:
+- Authentication
+- Authorization
+- Password protection
+- Session management
+- SQL injection prevention
+- Cross-site scripting protection
+- Cross-site request forgery protection
+- File upload security
+- Directory access restrictions
+- Sensitive configuration protection
+- HTTPS configuration
+
+**Chapter 8: Risk and Vulnerability Assessment**
+- Identified issue
+- Description
+- Severity
+- Potential impact
+- Recommended corrective action
+
+**Chapter 9: Test Results and Defect Management**
+
+For each test case, include:
+- Test case ID
+- Test objective
+- Preconditions
+- Test steps
+- Expected result
+- Actual result
+- Status
+- Evidence or remarks
+
+Use these status values:
+- Pass
+- Fail
+- Blocked
+- Not Tested
+
+Use these severity classifications:
+- Critical
+- High
+- Medium
+- Low
+- Informational
+
+**Chapter 10: Testing Summary**
+
+**Chapter 11: Security Recommendations**
+
+**Chapter 12: Conclusion and Deployment Readiness**
+
+**Appendices**
+- Test case tables
+- Test coverage matrix
+- Defect tracking table
+- Security assessment matrix
+- Testing workflow diagram
+- Authentication testing flowchart
+- Risk assessment matrix
+
+Only report tests that were genuinely performed. Clearly identify untested areas and limitations. Perform only authorized, non-destructive security checks. Never conduct destructive testing or expose sensitive information.
+
+### DOCUMENT 6: PROJECT COMPLETION AND TECHNICAL HANDOVER REPORT
+
+Create a professional project completion and handover report suitable for institutional management, IT departments, and future developers.
+
+Include:
+
+**Preliminary Pages**
+- Cover page
+- Document control
+- Revision history
+- Table of contents
+- List of figures and tables
+- Approval and acceptance page with blank signature fields
+
+**Chapter 1: Executive Summary**
+
+**Chapter 2: Project Description**
+- Project background
+- Purpose
+- Objectives
+- Scope
+- Intended beneficiaries
+
+**Chapter 3: System Overview**
+- Public website
+- Administrator dashboard
+- System architecture
+- Actual implemented modules
+
+**Chapter 4: Technical Implementation**
+- Programming languages
+- Frameworks and libraries
+- Database technology
+- Hosting requirements
+- Application architecture
+- File and folder structure
+
+**Chapter 5: Implemented Features**
+- List all verified implemented features
+- Explain their purpose
+- Identify incomplete or pending features
+
+**Chapter 6: Testing and Quality Assurance**
+- Testing activities
+- Actual results
+- Identified issues
+- Resolved issues
+- Remaining issues
+
+**Chapter 7: Project Deliverables**
+- Website source code
+- Database files
+- Technical documentation
+- Administrator manual
+- Deployment instructions
+- Other verified deliverables
+
+**Chapter 8: Hosting and Deployment Handover**
+- Domain information fields
+- Hosting environment
+- Deployment structure
+- Database handover
+- SSL/HTTPS information
+- Backup arrangements
+
+Do not include actual passwords, private keys, or other secrets.
+
+**Chapter 9: Administrator and User Handover**
+- Administrator responsibilities
+- Content management responsibilities
+- User management
+- Operational procedures
+
+**Chapter 10: Security and Ownership**
+- Security responsibilities
+- Source code handover
+- Database handover
+- Access management
+- Intellectual property and ownership information, only where verified
+
+**Chapter 11: Maintenance and Technical Support**
+
+**Chapter 12: Outstanding Issues and Future Recommendations**
+
+**Chapter 13: Project Completion and Acceptance**
+- Completion summary
+- Handover checklist
+- Acceptance criteria
+- Approval fields
+- Signatures and dates left blank for authorized officials
+
+**Appendices**
+- System architecture
+- Module structure
+- Deployment workflow
+- Deliverables checklist
+- Handover checklist
+- Maintenance workflow
+
+Do not invent project dates, costs, approvals, signatures, ownership claims, or completed activities.
+
+## 4. Diagrams, Flowcharts, and Visual Materials
+
+Visual documentation is mandatory wherever it improves understanding.
+
+Create professional, clearly labeled diagrams based on the actual system.
+
+Include appropriate examples such as:
+
+1. Overall system architecture diagram
+2. Public website and administrator dashboard architecture
+3. UML use case diagram
+4. Data flow diagram (Level 0 and Level 1)
+5. Entity relationship diagram
+6. Database architecture diagram
+7. System activity diagrams
+8. Login and authentication flowchart
+9. Administrator content management workflow
+10. File upload and processing workflow
+11. Database operation flowchart
+12. Website deployment architecture
+13. Domain and SSL configuration diagram
+14. Backup and recovery flowchart
+15. Software testing lifecycle diagram
+16. Security assessment workflow
+17. Project handover workflow
+
+Only include diagrams relevant to the actual project.
+
+For each diagram:
+- Add a figure number.
+- Add a clear title.
+- Add a caption.
+- Explain the diagram in the document.
+- Ensure labels are readable.
+- Use consistent professional colors and symbols.
+- Avoid unnecessary decorative graphics.
+
+Use Mermaid, UML, or another suitable diagramming method where appropriate. Render diagrams as actual visual figures in the final documents rather than leaving raw diagram code.
+
+## 5. Document Design and Formatting Standards
+
+All six documents must have a consistent, formal institutional design.
+
+Use the following standards:
+
+- Paper size: A4
+- Orientation: Portrait, except wide diagrams or tables where landscape is appropriate
+- Professional institutional cover page
+- Consistent headers and footers
+- Automatic table of contents
+- Numbered chapters and sections
+- Numbered tables and figures
+- Consistent fonts and spacing
+- Professional page numbering
+- Proper margins
+- Clear heading hierarchy
+- Well-formatted tables
+- High-quality diagrams
+- Formal technical writing
+- Correct spelling and grammar
+
+Use a clean, modern, academic, and institutional style suitable for official organizational submission.
+
+Do not use excessive decorative colors or informal language.
+
+## 6. Document Metadata
+
+Inspect the project for verified information about:
+- Project name
+- Organization or institution name
+- Project version
+- Development technologies
+- Database system
+- Development environment
+- Production environment, if known
+
+If any information is unavailable, use a clearly marked placeholder such as:
+
+[Organization Name]
+
+[Project Name]
+
+[Document Version]
+
+[Prepared By]
+
+[Date]
+
+Do not fabricate missing details.
+
+Use consistent project names, technology details, version numbers, and terminology across all six documents.
+
+## 7. Final Deliverables
+
+Create a dedicated folder named:
+
+INSTITUTIONAL_WEBSITE_TECHNICAL_DOCUMENTATION
+
+Inside it, create six separate folders:
+
+1. 01_SRS
+2. 02_DATABASE_DESIGN
+3. 03_ADMINISTRATOR_USER_MANUAL
+4. 04_INSTALLATION_DEPLOYMENT_GUIDE
+5. 05_TESTING_SECURITY_REPORT
+6. 06_PROJECT_COMPLETION_HANDOVER
+
+For each document, generate:
+
+- An editable Microsoft Word (.docx) file
+- A professionally formatted PDF (.pdf) file
+
+Use these filenames:
+
+1. Software_Requirements_Specification.docx and Software_Requirements_Specification.pdf
+2. Database_Design_Document.docx and Database_Design_Document.pdf
+3. Administrator_User_Manual.docx and Administrator_User_Manual.pdf
+4. Installation_and_Deployment_Guide.docx and Installation_and_Deployment_Guide.pdf
+5. Software_Testing_and_Security_Report.docx and Software_Testing_and_Security_Report.pdf
+6. Project_Completion_and_Technical_Handover_Report.docx and Project_Completion_and_Technical_Handover_Report.pdf
+
+Also create a README file explaining the purpose and contents of all six documents.
+
+## 8. Quality Assurance Before Delivery
+
+Before considering the task complete:
+
+1. Verify that all six documents exist.
+2. Verify that each Word document opens correctly.
+3. Verify that each PDF opens correctly.
+4. Check that the table of contents and page numbering work.
+5. Check all diagrams and figures.
+6. Check that tables are readable and not cut off.
+7. Check spelling, grammar, formatting, and numbering.
+8. Check consistency between all six documents.
+9. Verify that technical descriptions match the actual source code and database.
+10. Remove any passwords, credentials, or confidential information.
+11. Identify any missing information or sections requiring institutional confirmation.
+12. Ensure that no unsupported test results or security claims are included.
+
+## 9. Final Execution Instruction
+
+Work systematically and autonomously.
+
+First inspect the complete existing website project. Then analyze the application, database, architecture, modules, workflows, and security mechanisms. Finally, generate all six complete technical documents with professional formatting, actual screenshots where available, diagrams, flowcharts, tables, and appendices.
+
+Do not stop after producing outlines or sample pages. Generate the complete documents.
+
+Do not redesign or modify my website. This task is strictly for analyzing, documenting, and producing technical documentation.
+
+If the environment supports file creation, save all deliverables in the specified folder and provide direct links to the generated files.
+
+At the end, provide a short completion report listing:
+- The six documents created
+- The location is under the document folder named new doc
+- Any missing information
+- Any sections that require manual verification or institutional approval
+
+**The final result must be a complete, accurate, professional technical documentation package based on my actual website project—not generic sample documentation.**
